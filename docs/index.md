@@ -1,43 +1,37 @@
 ---
 pageType: home
+title: 编程笔记
+slug: /
 
 hero:
-  name: My Site
-  text: A cool website!
-  tagline: This is the tagline
+  name: 编程笔记
+  text: 个人技术知识库
+  tagline: 记录.NET/C#、Python、AI、软件设计等领域的学习笔记和实践经验
   actions:
     - theme: brand
-      text: Quick Start
-      link: /guide/start/introduction
+      text: .NET/C# 笔记
+      link: /dotnet/basic/func-and-action
     - theme: alt
-      text: GitHub
-      link: https://github.com/web-infra-dev/rspress
+      text: Python 笔记
+      link: /python/uv
   image:
     src: /rspress-icon.png
     alt: Logo
 features:
-  - title: Blazing fast build speed
-    details: The core compilation module is based on the Rust front-end toolchain, providing a more ultimate development experience.
-    icon: 🏃🏻‍♀️
-    link: /guide/start/introduction
-  - title: Support for MDX content writing
-    details: MDX is a powerful way to write content, allowing you to use React components in Markdown.
-    icon: 📦
-    link: /guide/use-mdx/components
-  - title: Built-in full-text search
-    details: Automatically generates a full-text search index for you during construction, providing out-of-the-box full-text search capabilities.
-    icon: 🎨
-    link: https://rspress.rs/guide/advanced/custom-search
-  - title: AI-friendly
-    details: Generate llms.txt and Markdown files compliant with the llms.txt specification through SSG-MD, making it easier for large language models to understand and use your documentation.
+  - title: .NET/C#
+    details: 包含C#语言特性、ASP.NET Core WebAPI、Entity Framework Core、多线程编程等技术栈的学习笔记和最佳实践。
+    icon: 🟢
+    link: /dotnet/basic/func-and-action
+  - title: Python
+    details: Python编程、数据处理、uv包管理器、标准库使用、第三方库最佳实践等内容。
+    icon: 🐍
+    link: /python/uv
+  - title: AI/大模型
+    details: AI技术、大模型应用、RAG、Agent开发等相关技术笔记。
     icon: 🤖
-    link: https://rspress.rs/guide/basic/ssg-md
-  - title: Static site generation
-    details: In production, it automatically builds into static HTML files, which can be easily deployed anywhere.
-    icon: 🌈
-    link: https://rspress.rs/guide/basic/ssg
-  - title: Providing multiple custom capabilities
-    details: Through its extension mechanism, you can easily extend theme UI and build process.
-    icon: 🔥
-    link: https://rspress.rs/guide/basic/custom-theme
+    link: /ai/ralph
+  - title: 软件设计
+    details: 系统设计原则、架构设计、软件工程、程序员成长等相关内容。
+    icon: 🏗️
+    link: /software-design/good-system-design-i-know
 ---

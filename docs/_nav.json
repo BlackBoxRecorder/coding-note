@@ -1,16 +1,69 @@
 [
   {
-    "text": "Guide",
-    "link": "/guide/start/introduction",
-    "activeMatch": "/guide/"
+    "text": ".NET/C#",
+    "items": [
+      {
+        "text": "基础",
+        "link": "/dotnet/basic/"
+      },
+      {
+        "text": "面向对象",
+        "link": "/dotnet/oop/"
+      },
+      {
+        "text": "数据结构",
+        "link": "/dotnet/data-structure/"
+      },
+      {
+        "text": "语言特性",
+        "link": "/dotnet/language-features/"
+      },
+      {
+        "text": "多线程编程",
+        "link": "/dotnet/multithreading/"
+      },
+      {
+        "text": "WebAPI",
+        "link": "/dotnet/webapi/"
+      },
+      {
+        "text": "ORM",
+        "link": "/dotnet/orm/"
+      },
+      {
+        "text": "GRPC",
+        "link": "/dotnet/grpc/"
+      },
+      {
+        "text": "第三方库",
+        "link": "/dotnet/third-party/"
+      }
+    ]
   },
   {
-    "text": "API",
-    "link": "/api/",
-    "activeMatch": "/api/"
+    "text": "Python",
+    "items": [
+      {
+        "text": "标准库",
+        "link": "/python/stdlib/"
+      },
+      {
+        "text": "第三方包",
+        "link": "/python/third-party/"
+      }
+    ]
   },
   {
-    "text": "Document",
-    "link": "https://rspress.rs/"
+    "text": "AI/大模型",
+    "items": [
+      {
+        "text": "Ralph AI助手框架",
+        "link": "/ai/ralph"
+      }
+    ]
+  },
+  {
+    "text": "软件设计",
+    "link": "/software-design/"
   }
 ]
