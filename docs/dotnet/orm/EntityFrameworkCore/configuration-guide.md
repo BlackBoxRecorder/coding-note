@@ -56,7 +56,6 @@ sidebar:
 3. 密钥管理器（Secret Manager）
 4. 云配置中心（如 Azure Key Vault、阿里云配置中心等）
 
-> 详细的连接字符串环境变量配置方法请参考 [连接字符串设置成环境变量](/dotnet/orm/entityframeworkcore/efcore/连接字符串设置成环境变量)
 
 ### 1.3 读取连接字符串
 
@@ -136,7 +135,6 @@ builder.Services.AddDbContext<AppDbContext>(options => ..., ServiceLifetime.Sing
 ```
 
 > **注意**：将 DbContext 注册为 Singleton 时需要特别小心，因为 DbContext 不是线程安全的，并且会缓存数据导致数据不一致。
-> 如果需要在单例服务中使用 DbContext，请参考 [在单例服务中使用DbContext](/dotnet/orm/entityframeworkcore/efcore/在单例服务中使用DbContext)
 
 ### 2.3 DbContext 池配置
 
@@ -151,7 +149,6 @@ builder.Services.AddDbContextPool<AppDbContext>(options =>
 builder.Services.AddDbContextPool<AppDbContext>(options => ..., poolSize: 2048);
 ```
 
-> DbContext 池的详细介绍请参考 [DbContext 池](/dotnet/orm/entityframeworkcore/efcore/DbContext%20池)
 
 ## 3. 日志配置
 
@@ -375,6 +372,4 @@ optionsBuilder.EnableSensitiveDataLogging(false); // false 表示不记录敏感
 
 ## 下一步学习
 
-- 学习 EF Core 查询技巧：[EFCore 查询最佳实践](/dotnet/orm/entityframeworkcore/query-best-practices)
-- 掌握 EF Core 迁移功能：[EFCore 迁移完整指南](/dotnet/orm/entityframeworkcore/migrations-complete-guide)
-- 学习在 ASP.NET Core 中使用 EF Core：[在 ASP.NET Core 中集成 EFCore](/dotnet/orm/entityframeworkcore/aspnetcore-integration)
+- 学习在 ASP.NET Core 中使用 EF Core：[在 ASP.NET Core 中集成 EFCore](./aspnetcore-integration)

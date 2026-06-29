@@ -92,7 +92,7 @@ public class AppDbContext : DbContext
 }
 ```
 
-> 详细的模型配置请参考 [EFCore 配置指南](/dotnet/orm/entityframeworkcore/configuration-guide)
+> 详细的模型配置请参考 [EFCore 配置指南](./configuration-guide)
 
 ## 2. 进阶配置
 
@@ -109,7 +109,6 @@ builder.Services.AddDbContextPool<AppDbContext>(options =>
 ```
 
 性能提升通常在 10%~30% 左右，推荐在生产环境启用。
-> DbContext 池的详细介绍请参考 [DbContext 池](/dotnet/orm/entityframeworkcore/efcore/DbContext%20池)
 
 ### 2.2 配置 DbContext 生命周期
 
@@ -320,7 +319,6 @@ public class SingletonProductService
 }
 ```
 
-> 详细的解决方法请参考 [在单例服务中使用DbContext](/dotnet/orm/entityframeworkcore/efcore/在单例服务中使用DbContext)
 
 ### 4.2 自动应用迁移
 
@@ -527,9 +525,3 @@ YourProject/
 └── tests/
     └── YourProject.Tests/           # 单元测试、集成测试
 ```
-
-## 下一步学习
-
-- 掌握 EF Core 查询技巧：[EFCore 查询最佳实践](/dotnet/orm/entityframeworkcore/query-best-practices)
-- 学习 EF Core 迁移功能：[EFCore 迁移完整指南](/dotnet/orm/entityframeworkcore/migrations-complete-guide)
-- 掌握 EF Core 性能优化：[EFCore 性能优化指南](/dotnet/orm/entityframeworkcore/performance-optimization)

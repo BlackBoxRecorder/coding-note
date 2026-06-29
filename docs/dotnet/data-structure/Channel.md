@@ -24,7 +24,7 @@ draft: false
 
 ### 示例代码
 
-```csharp:src/ChannelExample.cs
+```csharp
 using System;
 using System.Threading;
 using System.Threading.Channels;

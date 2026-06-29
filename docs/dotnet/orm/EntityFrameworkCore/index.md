@@ -63,13 +63,10 @@ EF Core 通过数据库提供程序（Provider）的模式支持几乎所有主�
 ### 4. 数据迁移功能
 
 内置数据迁移（Migrations）功能，可以通过代码来管理数据库架构的版本迭代，支持自动生成迁移脚本、升级和回滚数据库。
-> 详细使用方法请参考 [EFCore 迁移完整指南](/dotnet/orm/entityframeworkcore/migrations-complete-guide) 和 [数据库迁移](/dotnet/orm/entityframeworkcore/efcore/数据库迁移)
 
 ### 5. 性能优化特性
 
 - DbContext 池：重用 DbContext 实例，减少对象创建开销
-
-> 详细使用方法请参考 [DbContext 池](/dotnet/orm/entityframeworkcore/efcore/DbContext%20池)
 
 - 批量操作：支持批量增删改，减少数据库往返次数
 - 查询缓存：支持二级缓存，提高重复查询性能
@@ -126,6 +123,5 @@ EF Core 通过数据库提供程序（Provider）的模式支持几乎所有主�
 
 ## 下一步学习
 
-- 🚀 [EFCore 快速上手](/dotnet/orm/entityframeworkcore/quick-start)：从零开始搭建你的第一个 EF Core 项目
-- 📚 [EFCore 核心概念](/dotnet/orm/entityframeworkcore/core-concepts)：深入了解 EF Core 的核心组件和工作原理
-- ⚙️ [EFCore 配置指南](/dotnet/orm/entityframeworkcore/configuration-guide)：学习如何配置 EF Core 和数据库连接
+- 📚 [EFCore 核心概念](./core-concepts)：深入了解 EF Core 的核心组件和工作原理
+- ⚙️ [EFCore 配置指南](./configuration-guide)：学习如何配置 EF Core 和数据库连接

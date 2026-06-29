@@ -60,7 +60,7 @@ public class AppDbContext : DbContext
 }
 ```
 
-> 在 ASP.NET Core 中使用 EF Core 的详细配置请参考 [在 ASP.NET Core 中集成 EFCore](/dotnet/orm/entityframeworkcore/aspnetcore-integration)
+> 在 ASP.NET Core 中使用 EF Core 的详细配置请参考 [在 ASP.NET Core 中集成 EFCore](./aspnetcore-integration)
 
 ## 2. DbSet<TEntity>
 
@@ -177,7 +177,6 @@ var products = await dbContext.Products
     .ToListAsync();
 ```
 
-> 更多查询优化技巧请参考 [EFCore 查询最佳实践](/dotnet/orm/entityframeworkcore/query-best-practices)
 
 ## 5. 关系配置
 
@@ -327,10 +326,6 @@ EF Core 会比较当前数据模型和上次迁移时的快照，自动生成迁
 2. 创建新的迁移：`dotnet ef migrations add <迁移名称>`
 3. 应用迁移到数据库：`dotnet ef database update`
 
-> 迁移功能的详细使用请参考 [EFCore 迁移完整指南](/dotnet/orm/entityframeworkcore/migrations-complete-guide)
-
 ## 下一步学习
 
-- 学习 EF Core 的配置方法：[EFCore 配置指南](/dotnet/orm/entityframeworkcore/configuration-guide)
-- 掌握 EF Core 查询技巧：[EFCore 查询最佳实践](/dotnet/orm/entityframeworkcore/query-best-practices)
-- 学习 EF Core 性能优化：[EFCore 性能优化指南](/dotnet/orm/entityframeworkcore/performance-optimization)
+- 学习 EF Core 的配置方法：[EFCore 配置指南](./configuration-guide)
