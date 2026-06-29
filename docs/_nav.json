@@ -50,6 +50,14 @@
       {
         "text": "第三方包",
         "link": "/python/third-party/"
+      },
+      {
+        "text": "FastMCP",
+        "link": "/python/fastmcp/"
+      },
+      {
+        "text": "多线程/异步",
+        "link": "/python/multithreading/"
       }
     ]
   },
@@ -59,11 +67,36 @@
       {
         "text": "Ralph AI助手框架",
         "link": "/ai/ralph"
+      },
+      {
+        "text": "AgentScope",
+        "link": "/ai/agentscop/"
       }
     ]
   },
   {
     "text": "软件设计",
     "link": "/software-design/"
+  },
+  {
+    "text": "Node.js",
+    "items": [
+      {
+        "text": "HonoJS",
+        "link": "/nodejs/honojs/"
+      },
+      {
+        "text": "CLI 开发",
+        "link": "/nodejs/cli/"
+      },
+      {
+        "text": "多线程/并发",
+        "link": "/nodejs/multithreading/"
+      }
+    ]
+  },
+  {
+    "text": "Vue",
+    "link": "/vue/"
   }
 ]
